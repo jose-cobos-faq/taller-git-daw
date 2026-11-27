@@ -4,7 +4,7 @@ import alumnos
 
 
 def main():
-    print("=== Taller Git · 2º ASIR ===")
+    print("=== Taller Git · 2º DAW ===")
     for mod in sorted(pkgutil.iter_modules(alumnos.__path__), key=lambda m: m.name):
         try:
             modulo = importlib.import_module(f"alumnos.{mod.name}")
