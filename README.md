@@ -1,4 +1,4 @@
-# Taller de Git y GitHub · 2º ASIR
+# Taller de Git y GitHub · 2º DAW
 
 Programa colaborativo: cada miembro de la clase añade su propio saludo
 en la carpeta `alumnos/`.
