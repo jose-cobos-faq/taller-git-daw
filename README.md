@@ -19,18 +19,16 @@ python3 main.py
 
 | Nombre | Usuario GitHub | Comando Linux favorito |
 |--------|----------------|------------------------|
-|  Jose  |   collantes04  |        מַה נִשְׁמַע?        |
-|  Jose  |   shivato04    |         grep           |
+|  Jose  |   shivato04    |          מַה נִשְׁמַע?      |
 |--------|----------------|------------------------|
 | semari |    aparicius26 |         grep           |
+|--------|----------------|------------------------|
 | polaco |      h         |          tocar         |
 |--------|----------------|------------------------|
-| Jose   |        ?       |          ip            |
 | Jose   |         ?      |          ip            |
-|--------|----------------|------------------------|
 |--------|----------------|------------------------|
 |Juanma  |    juanma-ge   |         mkdir          |
 |--------|----------------|------------------------|
-| Felipe |   feliipegm    |       gitShalom        |
-| Felipe |   medina       |      MedinaMediner     |
-| Puya   |   medina       |      PuyaScript        |
+| Felipe |   feliipegm    |       MedinaMediner    |
+|--------|----------------|------------------------|
+| Puya   |   medina       |      PuyaScript       |
