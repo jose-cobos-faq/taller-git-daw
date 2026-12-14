@@ -28,8 +28,6 @@ python3 main.py
 |--------|----------------|------------------------|
 |Juanma  |    juanma-ge   |         mkdir          |
 |--------|----------------|------------------------|
-<<<<<<< HEAD
 | Felipe |   feliipegm    |       fastfetch        |
-=======
+|--------|----------------|------------------------|
 | Felipe |   feliipegm    |      MedinaMediner     |
->>>>>>> 377ead8093003f91c72a07bc755a58d2e8f4adfe
