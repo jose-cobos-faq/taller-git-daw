@@ -20,14 +20,17 @@ python3 main.py
 | Nombre | Usuario GitHub | Comando Linux favorito |
 |--------|----------------|------------------------|
 |  Jose  |   collantes04  |        מַה נִשְׁמַע?        |
+|  Jose  |   shivato04    |         grep           |
 |--------|----------------|------------------------|
-| Jose   |         ?      |          ip -br        |
+| semari |    aparicius26 |         grep           |
+| polaco |      h         |          tocar         |
 |--------|----------------|------------------------|
-| semari |      h         |           grep         |
+| Jose   |        ?       |          ip            |
+| Jose   |         ?      |          ip            |
 |--------|----------------|------------------------|
 |--------|----------------|------------------------|
 |Juanma  |    juanma-ge   |         mkdir          |
 |--------|----------------|------------------------|
-| Felipe |   feliipegm    |       fastfetch        |
-|--------|----------------|------------------------|
-| Felipe |   feliipegm    |      MedinaMediner     |
+| Felipe |   feliipegm    |       gitShalom        |
+| Felipe |   medina       |      MedinaMediner     |
+| Puya   |   medina       |      PuyaScript        |
