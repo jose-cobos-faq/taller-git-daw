@@ -38,4 +38,3 @@ python3 main.py
 | Felipe |   feliipegm    |       gitShalom        |
 =======
 | Felipe |   medina       |      MedinaMediner     |
->>>>>>> 377ead8093003f91c72a07bc755a58d2e8f4adfe
