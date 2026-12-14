@@ -19,4 +19,8 @@ python3 main.py
 
 | Nombre | Usuario GitHub | Comando Linux favorito |
 |--------|----------------|------------------------|
+| Jose   |         ?      |          ip            |
+|--------|----------------|------------------------|
+|--------|----------------|------------------------|
+|Juanma  | juanma-ge      | mkdir                  |
 | Felipe |   feliipegm    |       fastfetch        |
