@@ -19,7 +19,7 @@ python3 main.py
 
 | Nombre | Usuario GitHub | Comando Linux favorito |
 |--------|----------------|------------------------|
-|  Jose  |   collantes04  |         grep           |
+|  Jose  |   shivato04  |         grep           |
 |--------|----------------|------------------------|
 | semari |        h       |         grep           |
 <<<<<<< HEAD
@@ -35,7 +35,7 @@ python3 main.py
 |Juanma  |    juanma-ge   |         mkdir          |
 |--------|----------------|------------------------|
 <<<<<<< HEAD
-| Felipe |   feliipegm    |       fastfetch        |
+| Felipe |   feliipegm    |       gitShalom        |
 =======
-| Felipe |   feliipegm    |      MedinaMediner     |
+| Felipe |   medina       |      MedinaMediner     |
 >>>>>>> 377ead8093003f91c72a07bc755a58d2e8f4adfe
