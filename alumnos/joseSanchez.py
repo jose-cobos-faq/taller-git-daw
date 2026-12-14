@@ -1,5 +1,2 @@
-lista : list[int] = [1,2,3,4]
-
-for n in range(len(lista)):
-    print(lista[n])
-    
+def saludar():
+    print("Hola soy AgusTheKing y mi comando de linux favorito es mkdir")
