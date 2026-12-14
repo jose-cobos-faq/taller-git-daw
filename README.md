@@ -25,6 +25,7 @@ python3 main.py
 <<<<<<< HEAD
 | Jose   |         ?      |          ip -br        |
 =======
+|--------|----------------|------------------------|
 | semari |      h         |           grep         |
 |--------|----------------|------------------------|
 | Jose   |        ?       |          ip            |
@@ -38,3 +39,5 @@ python3 main.py
 =======
 | Felipe |   feliipegm    |      MedinaMediner     |
 >>>>>>> 377ead8093003f91c72a07bc755a58d2e8f4adfe
+|--------|----------------|------------------------|
+| Felipe |   feliipegm    |      MedinaMediner     |
