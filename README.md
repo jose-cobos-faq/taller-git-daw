@@ -26,4 +26,5 @@ python3 main.py
 |--------|----------------|------------------------|
 |--------|----------------|------------------------|
 |Juanma  |    juanma-ge   |         mkdir          |
-| Felipe |   feliipegm    |       puertoRealShalom |
+|--------|----------------|------------------------|
+| Felipe |   feliipegm    |      MedinaMediner     |
