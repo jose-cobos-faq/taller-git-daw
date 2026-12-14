@@ -32,3 +32,5 @@ python3 main.py
 |--------|----------------|------------------------|
 | Felipe |   feliipegm    |       gitShalom        |
 | Felipe |   medina       |      MedinaMediner     |
+| Puya   |   medina       |      PuyaScript        |
+
