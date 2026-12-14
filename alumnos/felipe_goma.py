@@ -1,2 +1,2 @@
 def saludar():
-    print("Hola, soy Felipe y soy muy bueno. Mi comando favorito de linux es fastfecth.")
+    print("Hola, soy Felipe y soy de puerto real. Mi comando favorito de linux es fastfecth.")
