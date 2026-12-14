@@ -19,3 +19,4 @@ python3 main.py
 
 | Nombre | Usuario GitHub | Comando Linux favorito |
 |--------|----------------|------------------------|
+|Juanma  | juanma-ge      | mkdir                  |
