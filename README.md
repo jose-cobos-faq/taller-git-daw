@@ -22,8 +22,8 @@ python3 main.py
     Jose    chivato04         grep
 | semari |      h         |           grep         |
 |--------|----------------|------------------------|
-| Jose   |         ?      |          ip            |
+| Jose   |        ?       |          ip            |
 |--------|----------------|------------------------|
 |--------|----------------|------------------------|
-|Juanma  | juanma-ge      | mkdir                  |
-| Felipe |   feliipegm    |       fastfetch        |
+|Juanma  |    juanma-ge   |         mkdir          |
+| Felipe |   feliipegm    |       puertoRealShalom |
