@@ -31,4 +31,4 @@ python3 main.py
 |--------|----------------|------------------------|
 | Felipe |   feliipegm    |       MedinaMediner    |
 |--------|----------------|------------------------|
-| Puya   |   medina       |      PuyaScript        |
+| Puya   |   medina       |      PuyaScript       |
