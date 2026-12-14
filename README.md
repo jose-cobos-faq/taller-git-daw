@@ -22,14 +22,19 @@ python3 main.py
 |  Jose  |   collantes04  |         grep           |
 |--------|----------------|------------------------|
 | semari |        h       |         grep           |
+<<<<<<< HEAD
 | Jose   |         ?      |          ip -br        |
+=======
 | semari |      h         |           grep         |
 |--------|----------------|------------------------|
 | Jose   |        ?       |          ip            |
 | Jose   |         ?      |          ip            |
+>>>>>>> 2a1be8012292941bc96e5e453d726ca90a89dbdb
 |--------|----------------|------------------------|
 |--------|----------------|------------------------|
 |Juanma  |    juanma-ge   |         mkdir          |
 |--------|----------------|------------------------|
 | Felipe |   feliipegm    |       fastfetch        |
+=======
 | Felipe |   feliipegm    |      MedinaMediner     |
+>>>>>>> 377ead8093003f91c72a07bc755a58d2e8f4adfe
