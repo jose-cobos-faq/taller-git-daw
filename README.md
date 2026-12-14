@@ -19,16 +19,22 @@ python3 main.py
 
 | Nombre | Usuario GitHub | Comando Linux favorito |
 |--------|----------------|------------------------|
-|  Jose  |   collantes04  |         grep           |
+|  Jose  |   shivato04  |         grep           |
 |--------|----------------|------------------------|
 | semari |        h       |         grep           |
+<<<<<<< HEAD
 | Jose   |         ?      |          ip -br        |
+=======
 | semari |      h         |           grep         |
 |--------|----------------|------------------------|
 | Jose   |        ?       |          ip            |
 | Jose   |         ?      |          ip            |
+>>>>>>> 2a1be8012292941bc96e5e453d726ca90a89dbdb
 |--------|----------------|------------------------|
 |--------|----------------|------------------------|
 |Juanma  |    juanma-ge   |         mkdir          |
 |--------|----------------|------------------------|
-| Felipe |   feliipegm    |       fastfetch        |
+<<<<<<< HEAD
+| Felipe |   feliipegm    |       gitShalom        |
+=======
+| Felipe |   medina       |      MedinaMediner     |
