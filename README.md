@@ -19,10 +19,11 @@ python3 main.py
 
 | Nombre | Usuario GitHub | Comando Linux favorito |
 |--------|----------------|------------------------|
-    Jose    collantes04         grep
-| semari |      h         |           grep         |
+|  Jose  |   collantes04  |         grep           |
 |--------|----------------|------------------------|
-| Jose   |         ?      |          ip            |
+| semari |        h       |         grep           |
+|--------|----------------|------------------------|
+| Jose   |        ?       |          ip            |
 |--------|----------------|------------------------|
 |--------|----------------|------------------------|
-|Juanma  | juanma-ge      | mkdir                  |
+|Juanma  |    juanma-ge   |         mkdir          |
